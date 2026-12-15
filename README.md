@@ -26,7 +26,7 @@ Final project for *Finance with AI Agents* (HKUST IEDA 4000H).
 - **Independent check:** `scripts/independent_check.py` recomputes every score from hand-counted confusion matrices with the textbook formulas and compares them with scikit-learn. Both give identical results for both labelers.
 
 ## Requirements
-- **WorkSwarm / JiuwenSwarm** with an OpenAI-compatible model configured. Tested: `pip install jiuwenswarm` (Windows, Python 3.11) talking to the WorkSwarm desktop app, model `deepseek-v4-flash-0731` through the TokenDance gateway (`https://tokendance.space/gateway/v1`).
+- **WorkSwarm / JiuwenSwarm** with an OpenAI-compatible model configured. Tested: `jiuwenswarm` 0.2.3 from pip (Windows, Python 3.11.3) talking to the WorkSwarm desktop app, model `deepseek-v4-flash-0731` through the TokenDance gateway (`https://tokendance.space/gateway/v1`).
 - **Python 3.11+**: `pip install -r requirements.txt`
 - **FinBERT comparison only:** `pip install torch transformers` (CPU is enough; about 5-15 minutes for 3,303 sentences).
 
@@ -69,12 +69,24 @@ python score.py --pred finbert_test_pred.csv --key ../keys/test_key.csv --input 
 - `scripts/score.py`: accuracy check against a key, if supplied,
 - `scripts/run_agent.py`: batch mode, one WorkSwarm request per sentence, for large files.
 
-**To use it:** import the folder in WorkSwarm's Skills page (absolute path to `skills/financial-sentiment-labeler`), open a new conversation, and ask it to label a CSV of `id,sentence` into a new output folder. `examples/new_case/input.csv` is a small example: 20 sentences from PhraseBank's `Sentences_50Agree.txt` that are **not** in the 75%-agreement set used above (so never seen in dev or test; lower annotator agreement, harder). Its key can be rebuilt with `scripts/make_keys.py --phrasebank Sentences_50Agree.txt`.
+**To use it:** zip the `skills/financial-sentiment-labeler` folder, upload the zip in WorkSwarm (**Skills → Create → Upload Skill**), check it is enabled, open a new conversation, and ask it to label a CSV of `id,sentence` into a new output folder. `examples/new_case/input.csv` is a small example: 20 sentences from PhraseBank's `Sentences_50Agree.txt` that are **not** in the 75%-agreement set used above (so never seen in dev or test; lower annotator agreement, harder). Its key can be rebuilt with `scripts/make_keys.py --phrasebank Sentences_50Agree.txt`.
 
 **Fresh-run record:** see `outputs/fresh_run/` and the section below.
 
 ## Fresh run of the Skill on a new case
-<!-- FRESH-RUN: filled in after the run -->
+Self-reproduction by the author (not a classmate), 15 December 2026, in a clean WorkSwarm conversation:
+
+1. Zipped `skills/financial-sentiment-labeler/` and imported it with WorkSwarm **Skills → Create → Upload Skill** (the uploader accepts a `.zip` with `SKILL.md` inside). It appeared under *Added Skills*, enabled.
+2. New conversation, Agent mode, model `deepseek-v4-flash-0731`, with approval required for each tool call. Prompt:
+   > Use the financial-sentiment-labeler skill. First list the skill files you loaded. Input: `<project>\examples\new_case\input.csv`. Output folder: `<project>\outputs\fresh_run`. Show me a short plan first. After I approve, label all 20 sentences following the skill, save predictions.csv, and run the skill's format check.
+3. The agent validated the input, wrote all 20 labels directly with its file-writing tool (no code used to choose labels), and ran `check_predictions.py` from the installed Skill folder: **PASS**. The approval prompts confirm it read only the input file and never the key. Tokens for the conversation: 74,143.
+4. Scored by the author outside WorkSwarm (the agent never saw the key):
+
+| Case | Sentences | Macro-F1 | Accuracy | Kappa |
+|---|---|---|---|---|
+| New case (Skill, fresh chat) | 20 | 0.752 | 0.750 | 0.624 |
+
+All 6 negative sentences were right; 5 mistakes were between neutral and positive/negative. These sentences had only 50-74% annotator agreement, so they are harder than the test set; 20 sentences show that the Skill works end to end, not a precise accuracy. Outputs: `outputs/fresh_run/predictions.csv`, `mistakes.csv`, `score_report.txt`. `scripts/independent_check.py` reproduces the same scores.
 
 ## Files
 | File | What it is |
