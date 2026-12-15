@@ -1,0 +1,151 @@
+id,label,confidence,reason
+10,positive,0.97,Operating profit more than doubled and net sales rose year over year.
+26,positive,0.95,"Net profit rose 11.4% year over year, a clear improvement for the company."
+34,positive,0.85,"Traffic and capacity both grew year over year, indicating expansion and optimism for the airline."
+62,positive,0.95,The acquisition is expected to considerably increase sales and market position.
+81,positive,0.95,"Operating profit rose from EUR 70,000 to EUR 190,000 in the period."
+124,positive,0.9,"The company expects net sales to increase, which is a favourable growth outlook."
+133,positive,0.95,Operating profit and net sales both increased compared to the prior-year period.
+145,positive,0.95,Comparable operating profit rose clearly year over year.
+191,positive,0.95,Net profit rose year over year from EUR 17.5 mn to EUR 19.2 mn.
+203,positive,0.95,Operating profit rose from EUR 1.94 mn to EUR 2.45 mn.
+218,positive,0.95,Operating profit rose clearly from EUR 7.5 mn to EUR 11.4 mn.
+322,positive,0.92,"Net sales grew 28% year over year, a clear favourable development."
+328,positive,0.95,Turnover rose clearly from EUR 17m to EUR 21m.
+386,neutral,0.9,Describes the target market for the phones with no good or bad news.
+454,positive,0.78,A technology that improves quality and throughput is a favourable operational improvement.
+481,positive,0.8,"The loss shrank quarter over quarter, an improvement in results."
+489,negative,0.97,The company slipped to a net loss from a year-earlier profit.
+499,positive,0.95,"Profit before taxes rose sharply year over year, from EUR 0.5 mn to EUR 9.6 mn."
+547,positive,0.9,"Management explicitly expresses satisfaction with the company's performance, a favourable signal for investors."
+582,positive,0.9,Being awarded a contract is a clearly favourable business event likely to lift the stock.
+616,positive,0.65,"The company successfully implemented customer solutions, indicating favourable business execution."
+619,positive,0.9,Winning a new order is clearly favourable for the company.
+658,positive,0.85,Strong consumer demand for the company's product is a clearly favourable development.
+665,positive,0.6,"The speaker expresses optimism about the region, which signals a favourable outlook."
+683,positive,0.55,Expectation of relatively good sales volumes is favourable for the company.
+687,positive,0.97,"Operating profit improved by 44.0%, a clear year-over-year gain."
+704,positive,0.9,"The company anticipates a EUR42m sales gain, a clearly favourable growth event."
+728,neutral,0.9,A routine job responsibility assignment with no price-relevant news.
+760,neutral,0.85,"Routine product description with no financial figures, comparison, or clear good/bad news for the stock price."
+772,neutral,0.95,Simply names the inventors with no financial or price-relevant information.
+810,neutral,0.85,A routine remark about informal information channels with no price-relevant good or bad news.
+816,neutral,0.85,States routine facts about a planned share acquisition with no comparison or clear price-moving signal.
+819,neutral,0.9,Describes the firm's assets under management as a static figure with no change or comparison.
+821,neutral,0.85,Holding talks with investors is a routine fact with no stated outcome or price impact.
+830,neutral,0.7,Speculation about possible buyers with no confirmed deal or clear price impact.
+837,neutral,0.7,Speculative statement about possibly setting up paper mills carries no clear good or bad news for the company.
+843,neutral,0.75,States a routine product feature with no clear effect on the stock price.
+856,neutral,0.9,States a routine fact about alliance membership with no price impact.
+857,neutral,0.9,States an expected completion date with no clear positive or negative price impact.
+884,neutral,0.9,A generic statement about values and sustainability carries no clear price impact.
+886,neutral,0.95,Merely announces an investor relations contact and conference logistics with no price-relevant news.
+898,neutral,0.78,States a routine project milestone with no financial outcome or comparison.
+899,neutral,0.85,A routine leadership appointment with no clear effect on the involved companies' stock prices.
+906,neutral,0.9,Describes the technical components of the company's product with no favorable or unfavorable news.
+972,neutral,0.9,"States a routine fact that a trade follows a previously announced agreement, with no good or bad news for the stock."
+1004,neutral,0.8,Describes a product developed for the company's bicentenary with no clear price impact.
+1054,neutral,0.75,States a routine organizational change with no clear price impact.
+1082,neutral,0.8,Describes a software feature with no sign of a price-moving event or comparison.
+1097,neutral,0.85,Describes a routine system rollout with no clear positive or negative impact on the stock price.
+1131,neutral,0.85,Announcing new market analyses is routine and carries no clear good or bad news for the stock.
+1138,negative,0.9,Lowered growth and margin forecasts are unfavourable guidance for the company.
+1163,positive,0.95,Winning orders worth EUR 10 million is clearly favourable news for the company.
+1184,positive,0.95,"Outokumpu won a new 28 million euro contract, a clearly favourable business development."
+1196,neutral,0.8,"Descriptive statement about a person wanting to impress with a handset, with no clear good or bad news for the stock."
+1211,neutral,0.9,Describes the company's products and a plant location with no good or bad news.
+1238,neutral,0.9,Routine description of the company's geographic presence with no change or comparison.
+1265,neutral,0.85,States a routine production figure with no change or price-relevant news.
+1389,positive,0.9,The proposed dividend rose from 0.90 EUR to 1.00 EUR year over year.
+1405,positive,0.97,"Pretax profit turned from a large loss to a profit, a clear improvement."
+1406,positive,0.97,Pretax profit swung from a loss of EUR 13.1 mn to a profit of EUR 80.8 mn.
+1412,positive,0.9,"Sales are expected to increase, a favourable growth outlook."
+1414,neutral,0.85,Sales expected to stay flat with no clear positive or negative movement.
+1465,positive,0.97,The company swung from a net loss to a net profit year over year.
+1513,neutral,0.95,A routine organizational fact with no impact on the stock price.
+1514,neutral,0.9,"States a routine fact about when the price will be set, with no sign of good or bad news."
+1535,neutral,0.75,A rebranding due to growth and internationalisation is a routine corporate change with no clear price impact.
+1543,neutral,0.85,Describes the post-sale corporate structure with no clear good or bad news for the stock.
+1566,neutral,0.9,States routine trading requirements with no good or bad news.
+1568,neutral,0.85,"The company states the deal will not affect its financial results, so there is no clear price impact."
+1592,neutral,0.95,Describes the contents of financial statements with no favourable or unfavourable information.
+1600,neutral,0.92,"Provides routine company facts and figures with no change or comparison, so no price impact."
+1613,neutral,0.95,Merely states board memberships; no financial impact or news event.
+1628,neutral,0.95,States the countries where the company operates with no good or bad news for the stock price.
+1655,neutral,0.95,Lists customer countries as a routine factual description with no price-relevant news.
+1732,neutral,0.85,States a routine operational fact about crane installation with no clear price impact.
+1742,neutral,0.95,States routine facts about a delegation with no good or bad news for the companies.
+1780,neutral,0.85,States the purchase amount with no comparison or clear price impact.
+1803,neutral,0.9,States a routine future plan with no indication of a price impact.
+1814,neutral,0.75,Announces a routine bond issuance with no clear price impact.
+1861,neutral,0.95,"Merely announces the publication date of quarterly results, with no actual figures or good/bad news."
+1927,positive,0.72,Securing a EUR74m revolving credit facility is a favourable financing event for the company.
+1941,neutral,0.95,"Merely announces the date of a scheduled financial statements publication, with no good or bad news."
+1948,neutral,0.9,"Describes how transaction consideration was paid, with no favorable or unfavorable implications for the stock price."
+1952,neutral,0.9,No financial information is given.
+1990,neutral,0.9,States a traded volume figure with no comparison or clear price impact.
+2003,neutral,0.9,A general statement about the industry's starting point carries no favourable or unfavourable news for stock prices.
+2011,neutral,0.95,Describes the company's business line with no good or bad news for the stock price.
+2043,positive,0.75,Launching a new power system product is a favourable event for the company.
+2091,neutral,0.92,Publication of a market analysis is a routine fact with no price impact.
+2109,neutral,0.9,States a routine fact about plant and headquarters location with no price impact.
+2120,neutral,0.95,Contact and distribution details only; no business news with price impact.
+2134,positive,0.85,A public tender offer is a favourable event that typically lifts the target's share price.
+2137,neutral,0.9,States routine facts about the company's operations with no good or bad news.
+2184,neutral,0.9,States a routine shareholding limit with no price-impacting news.
+2194,neutral,0.85,"Routine statement that the measures are no longer needed, with no clear price impact."
+2203,neutral,0.9,Describes the contract's contents with no good or bad news for the stock price.
+2215,neutral,0.82,Describes a routine deal term with no clear good or bad news for the company.
+2218,neutral,0.85,States the size of a divested stake with no sign of a price impact.
+2239,neutral,0.75,Describes a proposed stake exchange with no clear price impact for either company.
+2248,neutral,0.9,"Simply states that the buyer's identity is undisclosed, with no clear price impact."
+2289,neutral,0.9,States a routine operational timeline with no clear positive or negative impact.
+2321,neutral,0.9,"Merely lists who the sellers are, with no favorable or unfavorable information about the company."
+2343,negative,0.85,Restructuring costs represent expenses that weigh on earnings and are likely to pressure the stock price.
+2359,neutral,0.8,States an order value with no sign of a price impact.
+2361,neutral,0.85,States an order value with no comparison or sign of a price impact.
+2400,neutral,0.6,Reports ongoing talks over a deal with no stated outcome or price impact.
+2429,neutral,0.85,States a routine continuation of development with no sign of a price impact.
+2479,neutral,0.9,Describes the company's business areas with no sign of a price impact.
+2493,neutral,0.95,States the company's employee count as a routine fact with no price impact.
+2505,neutral,0.9,"Routine factual description of the company's founding, business scope, and capital with no change or comparison."
+2553,neutral,0.85,Reports quarterly sales and operating profit figures with no comparison or change signal.
+2576,neutral,0.9,States an estimated value of a stake with no change or comparison to signal price impact.
+2581,neutral,0.75,States a planned business transfer between entities with no clear price impact.
+2627,neutral,0.9,Describes a routine management appointment with no indication of price impact.
+2649,neutral,0.95,Describes routine agreement contents with no good or bad news.
+2720,neutral,0.9,States a schedule fact with no price impact.
+2729,neutral,0.95,Describes the company's business line with no news or price-impacting event.
+2760,neutral,0.85,Describes a routine board nomination rationale with no clear price impact.
+2771,neutral,0.85,"Describes project facts (floor space and investment amount) with no change, comparison, or clear price impact."
+2775,neutral,0.9,A routine detail about packaging material with no clear price impact.
+2778,neutral,0.9,States a floor area figure with no sign of a price impact.
+2805,neutral,0.9,Describes routine construction work scope with no clear good or bad news for investors.
+2864,negative,0.97,The company reported a loss compared to a profit in the prior-year period.
+2867,negative,0.92,"The company has struggled to make a profit for two years, indicating poor financial performance that would pressure the stock price."
+2868,negative,0.95,The company swung from a profit to an operating loss year over year.
+2885,negative,0.85,The fair value change declined from EUR 22.9 mn to EUR 15.8 mn.
+2889,negative,0.85,Mixed results casting a cloud over the planned IPO signal unfavorable news.
+2923,positive,0.96,Operating cash flow turned from negative to positive year over year.
+2944,positive,0.8,A product release announcement is a favourable event that could push the stock up.
+2951,neutral,0.85,"Describes a routine discussion with municipalities, with no clear good or bad news for the company."
+2966,positive,0.85,An acquisition attempt is a favourable expansion move that can push the stock price up.
+3008,neutral,0.75,A descriptive snapshot of the business's figures with no change or comparison to indicate a price impact.
+3015,neutral,0.9,Describes a product assortment with no price-relevant news.
+3020,neutral,0.95,States a routine project fact with no price-relevant change or comparison.
+3023,neutral,0.75,States a change in raw material need with no clear good or bad news for the stock.
+3026,neutral,0.85,Describes a routine construction fact with no clear price impact.
+3043,neutral,0.9,A quote about a creative challenge with no financial or stock-price relevance.
+3060,neutral,0.85,A weather disruption affecting households with no company or price-impacting information mentioned.
+3091,negative,0.97,Flight cancellations causing daily losses are clearly unfavourable and likely to push the stock down.
+3099,negative,0.85,Continued weakness in the product market is unfavourable for companies in that segment.
+3131,negative,0.9,A negative operating margin indicates the company is losing money on operations.
+3166,positive,0.9,A good first quarter above or in line with consensus is favourable news for the company.
+3179,positive,0.8,Citi announcing a new global custody services client is a favourable business win.
+3266,negative,0.97,Layoffs of 700 workers due to falling orders signal deteriorating business conditions.
+3345,negative,0.9,The company confirmed revenue for the year would be lower than the previous year's figure.
+3353,negative,0.93,Operating profit fell year over year.
+3387,negative,0.9,Revenue decreased slightly year over year.
+3388,negative,0.92,"Sales declined by 6 per cent, an unfavourable result for the company."
+3446,negative,0.85,"Operating profit fell from 0.9 m to 0.8 m, a decline that is likely to pressure the stock price."
+3450,negative,0.95,Shares fell sharply after a surprise drop in quarterly profits.

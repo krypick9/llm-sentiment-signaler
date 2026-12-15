@@ -1,0 +1,6 @@
+id,sentence,human_label,labeler_label,confidence,reason
+843,"Furthermore , our fully electrically driven cranes are environmentally friendly .",positive,neutral,0.75,States a routine product feature with no clear effect on the stock price.
+2343,"The total restructuring costs are expected to be about EUR 30mn , of which EUR 13.5 mn was booked in December 2008 .",neutral,negative,0.85,Restructuring costs represent expenses that weigh on earnings and are likely to pressure the stock price.
+2944,Nokia and Capcom announced that Resident Evil Degeneration will be released on N-Gage later this year .,neutral,positive,0.8,A product release announcement is a favourable event that could push the stock up.
+2966,"Finnish Konecranes is again trying to acquire Italian Fantuzzi , a manufacturer of gantry cranes and reach stackers .",neutral,positive,0.85,An acquisition attempt is a favourable expansion move that can push the stock price up.
+3060,"In Finland , snow storms brought trees down on power lines , cutting off electricity for some 2,000 households .",negative,neutral,0.85,A weather disruption affecting households with no company or price-impacting information mentioned.

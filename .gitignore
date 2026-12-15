@@ -1,0 +1,3 @@
+agent_sandbox/
+__pycache__/
+.env
