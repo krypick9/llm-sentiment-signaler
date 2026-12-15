@@ -88,6 +88,30 @@ Self-reproduction by the author (not a classmate), 15 December 2026, in a clean 
 
 All 6 negative sentences were right; 5 mistakes were between neutral and positive/negative. These sentences had only 50-74% annotator agreement, so they are harder than the test set; 20 sentences show that the Skill works end to end, not a precise accuracy. Outputs: `outputs/fresh_run/predictions.csv`, `mistakes.csv`, `score_report.txt`. `scripts/independent_check.py` reproduces the same scores.
 
+## Extension: multi-agent signaler (exploratory, `multi-agent` branch)
+Three labeler agents answer each sentence independently, each in its own WorkSwarm session, using the frozen v2 rules from different angles: **numbers** (figures and their change), **events** (deals, launches, layoffs, lawsuits) and **skeptic** (guards against reading plain descriptions as news). If all three agree, that label is final; otherwise a **judge** agent sees the sentence and the three answers with reasons and decides. Prompts: `prompts/multi/`. The prompts were frozen as first written; no tuning round.
+
+```
+python run_multi_agent.py --input data/dev_input.csv --out dev_pred_multi.csv
+python analyze_multi.py --multi dev_pred_multi.csv --single dev_pred_v2.csv --key ../keys/dev_key.csv --exclude data/dev_example_ids.csv
+```
+
+**Dev result (146 sentences):**
+
+| Labeler | Macro-F1 | Accuracy | Kappa |
+|---|---|---|---|
+| Single agent (prompt v2) | 0.958 | 0.966 | 0.936 |
+| Labeler: numbers | 0.929 | 0.938 | 0.884 |
+| Labeler: events | 0.934 | 0.938 | 0.885 |
+| Labeler: skeptic | 0.919 | 0.925 | 0.854 |
+| Majority vote (no judge) | 0.945 | 0.952 | 0.909 |
+| Multi-agent (3 + judge) | 0.941 | 0.952 | 0.910 |
+
+- The three agreed on 134 of 146 sentences (92%), and were right on 96% of those. The judge decided 12 and was right on 10; it overruled the majority twice and did no better than a plain majority vote.
+- About 3 WorkSwarm calls per sentence instead of 1; the dev run took about 3 hours instead of about 30 minutes.
+- **Caveats:** dev favours the single agent (its prompt was tuned on these sentences); the gap is 3 sentences (8 mistakes vs 5), not conclusive; not run on the test set for lack of time. `data/test_sample300_input.csv` and `data/test_sample150_input.csv` are prepared stratified random test samples (seed 2026) for a future held-out comparison.
+- **Conclusion:** on this formal news data, the extra agents added cost without a measurable gain.
+
 ## Files
 | File | What it is |
 |---|---|
@@ -102,6 +126,10 @@ All 6 negative sentences were right; 5 mistakes were between neutral and positiv
 | `finbert_test_pred.csv` | FinBERT labels on the test set |
 | `*mistakes*.csv` | Wrongly labelled sentences with human label, labeler label and reason |
 | `*_raw.jsonl` | Raw WorkSwarm replies for every request (execution evidence) |
+| `run_multi_agent.py` | Multi-agent runner: 3 labelers + judge (branch `multi-agent`) |
+| `analyze_multi.py` | Compares multi-agent, each labeler, majority vote and the single agent |
+| `prompts/multi/` | Labeler (numbers, events, skeptic) and judge prompts |
+| `dev_pred_multi.csv` | Multi-agent labels on dev, with each labeler's label and whether the judge was used |
 | `skills/financial-sentiment-labeler/` | The reusable Skill |
 | `examples/new_case/input.csv` | New case for the fresh run |
 

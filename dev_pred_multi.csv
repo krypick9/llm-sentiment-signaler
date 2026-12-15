@@ -1,0 +1,151 @@
+id,label,confidence,reason,l_numbers,l_events,l_skeptic,judge_used
+10,positive,0.963,All three labelers agreed: Operating profit more than doubled and net sales rose year over year.,positive,positive,positive,no
+26,positive,0.953,All three labelers agreed: Net profit rose 11.4% and sales rose 13.8% year over year.,positive,positive,positive,no
+34,positive,0.6,"Traffic (demand) grew 3.2%, a favourable expansion signal, even though capacity rising faster slightly tempers the gain.",positive,positive,neutral,yes
+62,positive,0.933,All three labelers agreed: The acquisition is expected to considerably increase sales and market position.,positive,positive,positive,no
+81,positive,0.95,"All three labelers agreed: Operating profit rose sharply from EUR 70,000 to EUR 190,000.",positive,positive,positive,no
+124,positive,0.857,"All three labelers agreed: The company expects net sales to increase, signalling growth and optimism.",positive,positive,positive,no
+133,positive,0.95,All three labelers agreed: Both operating profit and net sales increased compared to the same period in 2007.,positive,positive,positive,no
+145,positive,0.95,All three labelers agreed: Comparable operating profit rose clearly from EUR 730mn to EUR 854mn.,positive,positive,positive,no
+191,positive,0.95,"All three labelers agreed: Net profit rose year over year, from EUR 17.5 million to EUR 19.2 million.",positive,positive,positive,no
+203,positive,0.95,All three labelers agreed: Operating profit rose from EUR 1.94 mn to EUR 2.45 mn.,positive,positive,positive,no
+218,positive,0.95,All three labelers agreed: Operating profit rose clearly from EUR 7.5 mn to EUR 11.4 mn.,positive,positive,positive,no
+322,positive,0.933,"All three labelers agreed: Net sales grew 28% year over year, signalling strong business growth.",positive,positive,positive,no
+328,positive,0.95,All three labelers agreed: Turnover rose clearly from EUR17m to EUR21m.,positive,positive,positive,no
+386,neutral,0.833,All three labelers agreed: Describes the phones' target market with no clear good or bad news for the stock.,neutral,neutral,neutral,no
+454,positive,0.9,Improved product quality and increased throughput are clearly favourable operational developments likely to boost the company's value.,positive,positive,neutral,yes
+481,positive,0.66,"All three labelers agreed: The loss narrowed compared with the previous quarter, an improvement for the company.",positive,positive,positive,no
+489,negative,0.95,All three labelers agreed: The company slipped from a profit to a net loss year over year.,negative,negative,negative,no
+499,positive,0.96,All three labelers agreed: Pre-tax result rose sharply year over year.,positive,positive,positive,no
+547,positive,0.88,"All three labelers agreed: Management is very satisfied with the company's performance, signalling optimism.",positive,positive,positive,no
+582,positive,0.923,"All three labelers agreed: Metso Paper was awarded a rebuild contract, a clearly favourable business win.",positive,positive,positive,no
+616,positive,0.6,"The sentence states the company successfully implemented customer solutions, an explicitly favourable operational outcome for investors, so neutral is not justified merely by missing figures.",positive,neutral,neutral,yes
+619,positive,0.907,"All three labelers agreed: The company won a new order, a clearly favourable business event.",positive,positive,positive,no
+658,positive,0.783,"All three labelers agreed: Strong consumer reception of the product signals good demand, which is favourable for the company.",positive,positive,positive,no
+665,positive,0.7,"The speaker expresses clear optimism about the region, and optimism counts as a favourable signal under the rules.",positive,positive,neutral,yes
+683,positive,0.75,"Management's expectation that sales volumes will remain at relatively good levels signals a favourable outlook, which is optimism that should support the stock price.",positive,positive,neutral,yes
+687,positive,0.953,All three labelers agreed: Operating profit improved by 44 percent year over year.,positive,positive,positive,no
+704,positive,0.893,"All three labelers agreed: The company anticipates a sales gain, which is clearly favourable for its value.",positive,positive,positive,no
+728,neutral,0.89,All three labelers agreed: Describes a routine role assignment with no clear effect on the company's value.,neutral,neutral,neutral,no
+760,neutral,0.783,All three labelers agreed: Describes a product's tagline and OS compatibility with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+772,neutral,0.957,All three labelers agreed: The sentence only lists inventors' names with no news about the company's value.,neutral,neutral,neutral,no
+810,neutral,0.85,All three labelers agreed: A general statement about grapevine influence with no company event or price impact.,neutral,neutral,neutral,no
+816,neutral,0.8,"The sentence only states a small planned share acquisition (0.16% of shares outstanding) with no outcome or comparison, so it carries no clear good or bad news for the stock price.",neutral,positive,neutral,yes
+819,neutral,0.883,All three labelers agreed: Reports a routine fact about assets under management with no change or comparison.,neutral,neutral,neutral,no
+821,neutral,0.85,"All three labelers agreed: Merely reports planned talks with investors, carrying no clear good or bad news.",neutral,neutral,neutral,no
+830,neutral,0.75,"The sentence only speculates about potential buyers without confirming a deal, so there is no clear price-moving news.",positive,neutral,neutral,yes
+837,neutral,0.75,"The sentence only states a speculative possibility ('may be set up') with no commitment or confirmed event, so it carries no clear price impact.",neutral,positive,neutral,yes
+843,neutral,0.767,All three labelers agreed: States a routine product attribute with no clear price impact.,neutral,neutral,neutral,no
+856,neutral,0.883,All three labelers agreed: Membership in an alliance is a routine fact with no clear price impact.,neutral,neutral,neutral,no
+857,neutral,0.883,All three labelers agreed: Only states an expected completion timeline with no sign of a price impact.,neutral,neutral,neutral,no
+884,neutral,0.833,All three labelers agreed: A generic statement about performance with no specific news or price impact.,neutral,neutral,neutral,no
+886,neutral,0.933,All three labelers agreed: Merely announces the logistics of a conference call with no impact on company value.,neutral,neutral,neutral,no
+898,neutral,0.807,All three labelers agreed: Routine project-timeline fact with no clear good or bad news for investors.,neutral,neutral,neutral,no
+899,neutral,0.813,All three labelers agreed: Election of an executive to an industry council chairmanship is a routine appointment with no clear price impact.,neutral,neutral,neutral,no
+906,neutral,0.873,"All three labelers agreed: Describes the technical components of a product with no news of deals, orders, or financial impact.",neutral,neutral,neutral,no
+972,neutral,0.883,"All three labelers agreed: States that the trade follows a previously announced agreement, with no clear good or bad news for the stock price.",neutral,neutral,neutral,no
+1004,neutral,0.833,All three labelers agreed: Describes a product developed for an anniversary with no clear price impact.,neutral,neutral,neutral,no
+1054,neutral,0.833,All three labelers agreed: Reports an organizational change with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+1082,neutral,0.817,All three labelers agreed: Describes a software capability claim with no clear price-moving news.,neutral,neutral,neutral,no
+1097,neutral,0.783,All three labelers agreed: A routine technology deployment with no clear impact on the company's value or stock price.,neutral,neutral,neutral,no
+1131,neutral,0.86,All three labelers agreed: Announces availability of market analyses with no clear effect on the company's stock price.,neutral,neutral,neutral,no
+1138,negative,0.9,"All three labelers agreed: An analyst expects the company to lower its growth forecast and operating margin target, which is unfavourable news.",negative,negative,negative,no
+1163,positive,0.94,"All three labelers agreed: The company won new orders worth EUR 10 million, a clearly favorable event.",positive,positive,positive,no
+1184,positive,0.923,All three labelers agreed: Winning a 28 mln eur contract is clearly favourable for Outokumpu.,positive,positive,positive,no
+1196,neutral,0.767,All three labelers agreed: The sentence describes an unclear intent without reporting any event or figure that clearly affects the company's value.,neutral,neutral,neutral,no
+1211,neutral,0.933,All three labelers agreed: Describes routine company facts (products and plant location) with no clear price impact.,neutral,neutral,neutral,no
+1238,neutral,0.923,All three labelers agreed: States a routine fact about the company's geographic presence with no change or comparison.,neutral,neutral,neutral,no
+1265,neutral,0.883,"All three labelers agreed: States a past production figure with no change, comparison, or value implication.",neutral,neutral,neutral,no
+1389,positive,0.9,"All three labelers agreed: The proposed dividend per share rose from 0.90 to 1.00 EUR, which is favourable for investors.",positive,positive,positive,no
+1405,positive,0.957,All three labelers agreed: Pretax profit turned positive compared to a large loss a year earlier.,positive,positive,positive,no
+1406,positive,0.963,"All three labelers agreed: Pretax profit swung from a loss of EUR 13.1 mn to a profit of EUR 80.8 mn, a clear improvement.",positive,positive,positive,no
+1412,positive,0.833,All three labelers agreed: Expected sales increase signals growth and optimism for the company.,positive,positive,positive,no
+1414,neutral,0.867,All three labelers agreed: Flat sales outlook carries no clear good or bad news for the stock.,neutral,neutral,neutral,no
+1465,positive,0.96,All three labelers agreed: The company turned a year-over-year net loss into a net profit.,positive,positive,positive,no
+1513,neutral,0.917,All three labelers agreed: A routine reporting-structure announcement with no clear impact on stock price.,neutral,neutral,neutral,no
+1514,neutral,0.9,"All three labelers agreed: States a procedural detail about when the price will be set, with no good or bad news.",neutral,neutral,neutral,no
+1535,neutral,0.817,All three labelers agreed: A rebranding plan due to growth is a routine corporate update with no clear price impact.,neutral,neutral,neutral,no
+1543,neutral,0.817,All three labelers agreed: Describes the company's post-sale structure with no clear sign of price impact.,neutral,neutral,neutral,no
+1566,neutral,0.9,All three labelers agreed: Describes a routine trading rule with no impact on share price.,neutral,neutral,neutral,no
+1568,neutral,0.817,"All three labelers agreed: The company clarifies the deal's cash-flow effect but says it will not affect financial results since it was executed at fair value, carrying no clear good or bad news.",neutral,neutral,neutral,no
+1592,neutral,0.933,All three labelers agreed: Describes routine contents of financial statements with no impact on stock price.,neutral,neutral,neutral,no
+1600,neutral,0.95,All three labelers agreed: Routine company facts and figures with no sign of a price impact.,neutral,neutral,neutral,no
+1613,neutral,0.9,All three labelers agreed: A routine factual statement about board memberships with no clear good or bad news for the company.,neutral,neutral,neutral,no
+1628,neutral,0.933,"All three labelers agreed: States where the company operates, with no good or bad news for its value.",neutral,neutral,neutral,no
+1655,neutral,0.95,"All three labelers agreed: The sentence only lists the countries customers come from, a routine fact with no price impact.",neutral,neutral,neutral,no
+1732,neutral,0.85,All three labelers agreed: States a routine installation fact with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+1742,neutral,0.883,All three labelers agreed: Merely lists companies in a delegation with no price-relevant event.,neutral,neutral,neutral,no
+1780,neutral,0.85,All three labelers agreed: States a purchase amount with no comparison or clear price impact.,neutral,neutral,neutral,no
+1803,neutral,0.867,"All three labelers agreed: Routine statement about sites being added later, with no price impact indicated.",neutral,neutral,neutral,no
+1814,neutral,0.783,All three labelers agreed: Reports a routine covered bond issuance with no clear price impact.,neutral,neutral,neutral,no
+1861,neutral,0.95,All three labelers agreed: Announces a scheduled date for publishing results with no financial figures or clear price impact.,neutral,neutral,neutral,no
+1927,positive,0.7,"Securing a EUR74m revolving credit facility is a clearly favourable financing event that improves the company's liquidity position, so it is likely to push the stock price up.",neutral,positive,positive,yes
+1941,neutral,0.95,All three labelers agreed: Announces the date of publishing the financial statements bulletin with no good or bad news.,neutral,neutral,neutral,no
+1948,neutral,0.85,All three labelers agreed: Describes only the payment mechanics of a transaction with no sign of price impact.,neutral,neutral,neutral,no
+1952,neutral,0.9,All three labelers agreed: No financial information is given.,neutral,neutral,neutral,no
+1990,neutral,0.867,All three labelers agreed: Reports a trading volume figure for EUA credits with no comparison or clear price impact.,neutral,neutral,neutral,no
+2003,neutral,0.833,All three labelers agreed: A general statement about industry starting points with no price-relevant news for any company.,neutral,neutral,neutral,no
+2011,neutral,0.9,All three labelers agreed: A routine description of the company's business line with no good or bad news.,neutral,neutral,neutral,no
+2043,positive,0.8,"All three labelers agreed: The company announced a new product launch, which is a favourable event for its value.",positive,positive,positive,no
+2091,neutral,0.917,All three labelers agreed: Publication of a market analysis report carries no clear good or bad news for any company.,neutral,neutral,neutral,no
+2109,neutral,0.95,All three labelers agreed: Routine factual statement about a company's location with no price impact.,neutral,neutral,neutral,no
+2120,neutral,0.957,"All three labelers agreed: The sentence only gives contact details and distribution information, with no news affecting company value.",neutral,neutral,neutral,no
+2134,positive,0.817,"All three labelers agreed: Stockmann announced a public tender offer to acquire Lindex, a clear expansion move that is likely to be seen favourably.",positive,positive,positive,no
+2137,neutral,0.867,"All three labelers agreed: States where the company operates and where its personnel are based, with no good or bad news or change.",neutral,neutral,neutral,no
+2184,neutral,0.883,All three labelers agreed: States a routine shareholding limit with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+2194,neutral,0.783,All three labelers agreed: Routine company statement with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+2203,neutral,0.9,All three labelers agreed: Describes only the scope of the contract with no indication of price impact.,neutral,neutral,neutral,no
+2215,neutral,0.85,All three labelers agreed: Describes an option in a deal structure with no clear price impact.,neutral,neutral,neutral,no
+2218,neutral,0.817,All three labelers agreed: States the size of a divested stake with no indication of whether the sale helps or hurts the company.,neutral,neutral,neutral,no
+2239,neutral,0.807,All three labelers agreed: A stake exchange proposal is a structural fact with no clear direction of stock-price impact.,neutral,neutral,neutral,no
+2248,neutral,0.917,"All three labelers agreed: Merely states that the buyer's identity is unknown, with no clear good or bad news for the company.",neutral,neutral,neutral,no
+2289,neutral,0.85,All three labelers agreed: States an expected opening date with no clear effect on the company's value.,neutral,neutral,neutral,no
+2321,neutral,0.883,All three labelers agreed: Merely lists the sellers' composition with no indication of a price impact.,neutral,neutral,neutral,no
+2343,negative,0.85,All three labelers agreed: Restructuring costs reduce earnings and signal operational strain.,negative,negative,negative,no
+2359,neutral,0.8,All three labelers agreed: States an order value with no sign of a price impact.,neutral,neutral,neutral,no
+2361,neutral,0.833,All three labelers agreed: States the value of the orders with no comparison or sign of a price impact.,neutral,neutral,neutral,no
+2400,neutral,0.723,"All three labelers agreed: Reports ongoing talks over a deal with no outcome, terms, or sign of a price impact.",neutral,neutral,neutral,no
+2429,neutral,0.833,All three labelers agreed: Describes routine continuation of development with no clear good or bad news.,neutral,neutral,neutral,no
+2479,neutral,0.957,All three labelers agreed: Merely describes Cargotec's business areas with no news that would affect the stock price.,neutral,neutral,neutral,no
+2493,neutral,0.933,All three labelers agreed: States a routine employee count with no sign of a price impact.,neutral,neutral,neutral,no
+2505,neutral,0.9,All three labelers agreed: Routine company description with no good or bad news for investors.,neutral,neutral,neutral,no
+2553,neutral,0.867,"All three labelers agreed: Reports quarterly figures with no comparison or change, carrying no clear good or bad news.",neutral,neutral,neutral,no
+2576,neutral,0.833,All three labelers agreed: Reports a valuation estimate with no comparison or clear sign of price impact.,neutral,neutral,neutral,no
+2581,neutral,0.707,"All three labelers agreed: The sentence only announces an intended transfer of a business unit between partners, with no terms or clear value impact.",neutral,neutral,neutral,no
+2627,neutral,0.9,All three labelers agreed: A routine statement about a manager's career history with no clear price impact.,neutral,neutral,neutral,no
+2649,neutral,0.883,All three labelers agreed: States a routine part of the agreement with no sign of a price impact.,neutral,neutral,neutral,no
+2720,neutral,0.867,"All three labelers agreed: States only a scheduled operational date for the expanded plant, with no clear good or bad news.",neutral,neutral,neutral,no
+2729,neutral,0.933,All three labelers agreed: Describes the company's business with no news affecting its value.,neutral,neutral,neutral,no
+2760,neutral,0.85,All three labelers agreed: A board member election proposal based on experience is a routine governance matter with no clear price impact.,neutral,neutral,neutral,no
+2771,neutral,0.783,All three labelers agreed: Describes the store's floor space and investment amount with no sign of a price-moving outcome.,neutral,neutral,neutral,no
+2775,neutral,0.75,All three labelers agreed: A routine fact about packaging material with no clear impact on company value or stock price.,neutral,neutral,neutral,no
+2778,neutral,0.867,All three labelers agreed: Reports a factual figure about plant expansion with no indication of a price impact.,neutral,neutral,neutral,no
+2805,neutral,0.883,All three labelers agreed: Describes routine construction works with no favorable or unfavorable business news.,neutral,neutral,neutral,no
+2864,negative,0.963,All three labelers agreed: The company swung from a profit to a EUR 9.7 mn loss year over year.,negative,negative,negative,no
+2867,negative,0.9,"All three labelers agreed: The company has struggled to make a profit, which signals weak financial performance.",negative,negative,negative,no
+2868,negative,0.95,All three labelers agreed: The company swung from a profit to an operating loss year over year.,negative,negative,negative,no
+2885,negative,0.883,"All three labelers agreed: Fair value change of investment properties fell from EUR 22.9 mn to EUR 15.8 mn, indicating weaker gains.",negative,negative,negative,no
+2889,negative,0.84,"All three labelers agreed: Mixed quarterly results cast doubt over the planned IPO, which is unfavourable for the company.",negative,negative,negative,no
+2923,positive,0.95,All three labelers agreed: Operating cash flow turned positive versus a negative figure a year earlier.,positive,positive,positive,no
+2944,positive,0.74,All three labelers agreed: A new game release on Nokia's N-Gage platform is a favourable product-launch event for the companies involved.,positive,positive,positive,no
+2951,neutral,0.8,"All three labelers agreed: Merely reports that an issue arose during discussions, with no indication of impact on the company's value.",neutral,neutral,neutral,no
+2966,positive,0.75,"All three labelers agreed: An acquisition attempt signals expansion and growth intent, which investors generally view favourably.",positive,positive,positive,no
+3008,negative,0.75,"A net combined ratio of 133% is well above 100%, indicating clear underwriting losses that would push the stock price down.",negative,neutral,neutral,yes
+3015,neutral,0.933,All three labelers agreed: Describes the contents of a cosmetics collection with no price-relevant news.,neutral,neutral,neutral,no
+3020,neutral,0.9,All three labelers agreed: States a project's gross area with no sign of a price impact.,neutral,neutral,neutral,no
+3023,neutral,0.8,"The sentence only states a raw material volume increase with no comparison or stated profit impact, and the positive reading infers production activity that the sentence does not mention.",neutral,positive,neutral,yes
+3026,neutral,0.8,All three labelers agreed: Routine statement about the apartment block's location with no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+3043,neutral,0.867,All three labelers agreed: A management comment about a creative challenge carries no clear good or bad news for the stock price.,neutral,neutral,neutral,no
+3060,neutral,0.867,"All three labelers agreed: A weather event affecting households, with no company or price impact mentioned.",neutral,neutral,neutral,no
+3091,negative,0.963,All three labelers agreed: Flight cancellations causing daily losses are clearly unfavourable news for the company.,negative,negative,negative,no
+3099,negative,0.8,All three labelers agreed: A weak market outlook for the product segment signals unfavourable conditions for the companies involved.,negative,negative,negative,no
+3131,negative,0.95,All three labelers agreed: A negative operating margin indicates the company is operating at a loss.,negative,negative,negative,no
+3166,positive,0.867,"All three labelers agreed: Nokian Tyres reported a good first quarter at or above consensus, which is favourable news for the stock.",positive,positive,positive,no
+3179,neutral,0.8,"The quote only expresses satisfaction with an ongoing service relationship and contains no explicit new deal, change, or price-impacting event, so the events analyst's inference of newly secured business reads beyond what the sentence states.",neutral,positive,neutral,yes
+3266,negative,0.97,"All three labelers agreed: Elcoteq is laying off 700 workers due to falling orders, which signals declining business.",negative,negative,negative,no
+3345,negative,0.92,All three labelers agreed: The company confirmed its revenue for the full year would be lower than the prior year.,negative,negative,negative,no
+3353,negative,0.93,All three labelers agreed: Operating profit fell year over year.,negative,negative,negative,no
+3387,negative,0.757,"All three labelers agreed: Revenue fell slightly year over year, a mildly unfavourable result.",negative,negative,negative,no
+3388,negative,0.913,"All three labelers agreed: Sales decreased by 6 per cent, which is unfavourable for the company.",negative,negative,negative,no
+3446,negative,0.817,All three labelers agreed: Operating profits fell in the half-year.,negative,negative,negative,no
+3450,negative,0.97,All three labelers agreed: Cargotec's shares fell sharply after a surprise drop in quarterly profits.,negative,negative,negative,no
