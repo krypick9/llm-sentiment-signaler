@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+jiuwenswarm
+# FinBERT comparison only:
+# torch
+# transformers

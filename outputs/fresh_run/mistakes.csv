@@ -1,0 +1,6 @@
+id,sentence,human_label,labeler_label,confidence,reason
+758,"Biohit and VWR have been in close cooperation for a number of years in the US , where Biohit is one of VWR 's focus suppliers .",positive,neutral,0.8,Describes an existing cooperation with no new favourable or unfavourable event.
+1494,A realignment of interests in the sector is clearly under way .,positive,neutral,0.6,Notes a sector shift without indicating a favourable or unfavourable direction.
+1902,"It includes the company 's new , highly powerful , compact and scalable Flexi Multiradio 10 Base Station .",neutral,positive,0.75,"Introduces a new product described as highly powerful, compact and scalable."
+3955,Tikkurila acquired a majority stake in Kolorit Paints in the autumn of 2004 .,neutral,positive,0.8,Acquiring a majority stake is a favourable corporate development.
+4528,Rosen was cautious about being too optimistic inregard to the second half of the year .,neutral,negative,0.65,Cautious tone about the second half signals concern over the outlook.
